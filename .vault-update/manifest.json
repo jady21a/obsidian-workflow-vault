@@ -554,7 +554,7 @@
   },
   "2.Read/bases图书馆.base": {
    "mode": "file",
-   "sha": "c0f580201402931843215c451e1fcfe4d8c8499d"
+   "sha": "a379ed72b8dd4779978ce569a86cacc118853465"
   },
   "2.Read/bases影视库.base": {
    "mode": "file",
@@ -1179,6 +1179,7 @@
   ],
   "2.Read/bases图书馆.base": [
    "6092b4cd3836671c85574c7797d41eedb3fe11a6",
+   "a379ed72b8dd4779978ce569a86cacc118853465",
    "c0f580201402931843215c451e1fcfe4d8c8499d"
   ],
   "2.Read/bases影视库.base": [
@@ -2000,7 +2001,7 @@
    "sha": "6695c701ced0ee25f8b0942c1ef50b22621943c2"
   }
  },
- "notes": "- 图书馆和影视库改成一页总览：在读、读完、待读等按组排好，每组只显示它关心的字段，不用再来回切视图\n- 总览顶部有一排目录，点组名跳到那一组，点「全部」不分组平铺\n- 图书馆在读组的卡片上可以直接改「当前页」，进度自动重算\n- 切换视图的下拉菜单里，当前所在的视图现在有灰底标出",
+ "notes": "- 图书馆的卡片字段和作者自己库里的保持一致：在读、已读、待读、未读完组加上「听读」(只看 / 只听 / 先听后看 / 先看后听),在读、已读组还有「实际听读」\n- 在读组不再默认显示 currentPage;想在卡片上改页码，把 currentPage 加回在读组即可",
  "pkgs": {
   ".obsidian/plugins/better-word-count": "0.10.1",
   ".obsidian/plugins/calendar": "1.5.10",
@@ -2035,8 +2036,8 @@
   ".obsidian/plugins/vault-updater": "1.0.0",
   ".obsidian/themes/Minimal": "7.7.19"
  },
- "ref": "277f9972cba793ddb912e589553554c7b5fc6e3b",
+ "ref": "152b1d27f3cb5f2610202ab74ecacecf3e093a06",
  "repo": "jady21a/obsidian-workflow-vault",
  "schema": 1,
- "version": "1.2.0"
+ "version": "1.2.1"
 }
