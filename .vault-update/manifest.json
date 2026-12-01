@@ -106,15 +106,15 @@
   },
   ".obsidian/plugins/editable-cards/main.js": {
    "mode": "pkg",
-   "sha": "9f3f224536e4c84bb58f9ccccab833d5adbea618"
+   "sha": "e355265420b57b5ec09d9c0a7d1441e40141750f"
   },
   ".obsidian/plugins/editable-cards/manifest.json": {
    "mode": "pkg",
-   "sha": "683ab72a8c7d4256fe4cd159d771645109ed50bd"
+   "sha": "9e07b7d76e5c596548423efec22f998bbb7c5732"
   },
   ".obsidian/plugins/editable-cards/styles.css": {
    "mode": "pkg",
-   "sha": "bf18f589061a8b908779a145a6a38bb9240fe37e"
+   "sha": "56b03303e93b4fc72d4347fc668ce7f60ee9463c"
   },
   ".obsidian/plugins/homepage/data.json": {
    "mode": "json",
@@ -446,7 +446,7 @@
   },
   ".obsidian/snippets/bases-cards-tweak.css": {
    "mode": "file",
-   "sha": "e21f5162f4fc79d4a0b2b5a31871efb38234e413"
+   "sha": "976e50a953768360fc599f4bbab63075c3eee7c4"
   },
   ".obsidian/snippets/centered.css": {
    "mode": "file",
@@ -546,7 +546,7 @@
   },
   "2.Read/README.md": {
    "mode": "file",
-   "sha": "c574b0fed711ed7f763e30fbc2c21e1223b692f8"
+   "sha": "16d0319b8613399518d4f7ba16f660843d591afe"
   },
   "2.Read/assets/Pasted image 20260624184301.png": {
    "mode": "file",
@@ -554,11 +554,11 @@
   },
   "2.Read/bases图书馆.base": {
    "mode": "file",
-   "sha": "6092b4cd3836671c85574c7797d41eedb3fe11a6"
+   "sha": "c0f580201402931843215c451e1fcfe4d8c8499d"
   },
   "2.Read/bases影视库.base": {
    "mode": "file",
-   "sha": "e2bd9c7403513ac7d2d271e97b6a904ae4dbcab5"
+   "sha": "9506ba00ca5030ac4fff2e09852677ec034a63ab"
   },
   "2.Read/books/人类简史.md": {
    "mode": "file",
@@ -694,7 +694,7 @@
   },
   "README.md": {
    "mode": "file",
-   "sha": "fcfad868c404cbd445f467846b79800882b20d63"
+   "sha": "bda661630d9bd51fa30cb7bb194c3b2d46fd9361"
   },
   "homepage.md": {
    "mode": "file",
@@ -796,12 +796,15 @@
    "abab678e76ffdbade9b2f92099568cca82614aec"
   ],
   ".obsidian/plugins/editable-cards/main.js": [
-   "9f3f224536e4c84bb58f9ccccab833d5adbea618"
+   "9f3f224536e4c84bb58f9ccccab833d5adbea618",
+   "e355265420b57b5ec09d9c0a7d1441e40141750f"
   ],
   ".obsidian/plugins/editable-cards/manifest.json": [
-   "683ab72a8c7d4256fe4cd159d771645109ed50bd"
+   "683ab72a8c7d4256fe4cd159d771645109ed50bd",
+   "9e07b7d76e5c596548423efec22f998bbb7c5732"
   ],
   ".obsidian/plugins/editable-cards/styles.css": [
+   "56b03303e93b4fc72d4347fc668ce7f60ee9463c",
    "bf18f589061a8b908779a145a6a38bb9240fe37e"
   ],
   ".obsidian/plugins/homepage/data.json": [
@@ -1060,6 +1063,7 @@
    "4c5295118f12ad22d357c699fdd033aba68e9cbb"
   ],
   ".obsidian/snippets/bases-cards-tweak.css": [
+   "976e50a953768360fc599f4bbab63075c3eee7c4",
    "e21f5162f4fc79d4a0b2b5a31871efb38234e413"
   ],
   ".obsidian/snippets/centered.css": [
@@ -1163,6 +1167,7 @@
    "f99fd544c6f159a4973fb013fa2ceda24c8afefa"
   ],
   "2.Read/README.md": [
+   "16d0319b8613399518d4f7ba16f660843d591afe",
    "81e4c3f5b6344d5d33611b4b9a154feb78622598",
    "c574b0fed711ed7f763e30fbc2c21e1223b692f8"
   ],
@@ -1173,9 +1178,11 @@
    "92cb2a479f39a34025f33d57de30cd8a279668d5"
   ],
   "2.Read/bases图书馆.base": [
-   "6092b4cd3836671c85574c7797d41eedb3fe11a6"
+   "6092b4cd3836671c85574c7797d41eedb3fe11a6",
+   "c0f580201402931843215c451e1fcfe4d8c8499d"
   ],
   "2.Read/bases影视库.base": [
+   "9506ba00ca5030ac4fff2e09852677ec034a63ab",
    "e2bd9c7403513ac7d2d271e97b6a904ae4dbcab5"
   ],
   "2.Read/books/人类简史.md": [
@@ -1290,6 +1297,7 @@
    "cbb9434e8d3ce01662ab9949f7da082aaea24ac6"
   ],
   "README.md": [
+   "bda661630d9bd51fa30cb7bb194c3b2d46fd9361",
    "cbb9434e8d3ce01662ab9949f7da082aaea24ac6",
    "d63c885e38b4baa1e6d762a8adc59df78d0f8c2f",
    "ddc6118ed319c4f687e71cdc9ce1ca4e2cfc92bc",
@@ -1992,14 +2000,14 @@
    "sha": "6695c701ced0ee25f8b0942c1ef50b22621943c2"
   }
  },
- "notes": "- 新增「检查模板库更新」:以后出新版在库里一键更新，不动你的笔记\n- 书影库换成 Bases 版的「图书馆」和「影视库」,旧的 bases书架 不再使用\n- 首页热力图改成按每天写了多少字统计\n- 在项目页里新建任务，自动带上项目编号，不用再手动输入\n- 项目页的任务表和进度统计改成通用写法，复制到新项目页直接能用\n- 任务页的 try 记录插入后立刻显示\n- 学习插件的思维导图在手机上不再误触侧滑",
+ "notes": "- 图书馆和影视库改成一页总览：在读、读完、待读等按组排好，每组只显示它关心的字段，不用再来回切视图\n- 总览顶部有一排目录，点组名跳到那一组，点「全部」不分组平铺\n- 图书馆在读组的卡片上可以直接改「当前页」，进度自动重算\n- 切换视图的下拉菜单里，当前所在的视图现在有灰底标出",
  "pkgs": {
   ".obsidian/plugins/better-word-count": "0.10.1",
   ".obsidian/plugins/calendar": "1.5.10",
   ".obsidian/plugins/contribution-graph": "0.10.0",
   ".obsidian/plugins/dataview": "0.5.68",
   ".obsidian/plugins/easy-delete-image": "0.0.1",
-  ".obsidian/plugins/editable-cards": "0.1.0",
+  ".obsidian/plugins/editable-cards": "0.1.1",
   ".obsidian/plugins/homepage": "4.4.0",
   ".obsidian/plugins/inline-task-edit": "0.1.0",
   ".obsidian/plugins/jz-paste-optimizer": "1.0.0",
@@ -2027,8 +2035,8 @@
   ".obsidian/plugins/vault-updater": "1.0.0",
   ".obsidian/themes/Minimal": "7.7.19"
  },
- "ref": "a8d6c2f7157f14dfc147c7b1c5eab20f41889dae",
+ "ref": "277f9972cba793ddb912e589553554c7b5fc6e3b",
  "repo": "jady21a/obsidian-workflow-vault",
  "schema": 1,
- "version": "1.1.0"
+ "version": "1.2.0"
 }
