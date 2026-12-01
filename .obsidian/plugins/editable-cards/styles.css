@@ -11,23 +11,35 @@
   align-content: start;
 }
 
+/* 卡片占「封面 + 标题 + 每个字段」各一行(行数由 main.ts 写进 --ec-rows),用 subgrid 共享父网格的行:
+   同一排卡片的同一行一起按最高的那张撑开——书名完整显示,字段仍横向对齐。
+   卡片自己分两列:标签列按本卡最长的标签收窄(max-content),剩下的宽度全给值 */
 .ec-card {
   border: 1px solid var(--background-modifier-border);
   border-radius: 10px;
   padding: 10px;
   background: var(--background-primary);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span var(--ec-rows, 1);
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 4px;
+  row-gap: 3px;
+}
+
+.ec-cover,
+.ec-title {
+  grid-column: 1 / -1;
 }
 
 .ec-cover {
   width: 100%;
   aspect-ratio: 0.7;
-  object-fit: contain;
+  object-fit: contain; /* 完整显示不裁边;比例不同的封面会在框里留底色 */
   border-radius: 6px;
   cursor: pointer;
   background: var(--background-secondary);
+  margin-bottom: 3px;
 }
 
 .ec-title {
@@ -35,22 +47,28 @@
   font-size: var(--font-ui-medium);
   cursor: pointer;
   line-height: 1.3;
+  margin-bottom: 3px;
+  /* 单行,放不下末尾省略号,悬停看全名(title);多行版整排被长书名撑高太丑,已弃 */
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .ec-title:hover {
   color: var(--text-accent);
 }
 
+/* 字段行直接当卡片 subgrid 的行(列也借卡片的两列,同卡标签对齐),这层容器不参与布局 */
 .ec-fields {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
+  display: contents;
 }
 
 .ec-row {
+  grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: 4em 1fr;
+  grid-template-columns: subgrid;
   align-items: center;
-  gap: 6px;
+  min-height: 26px; /* 空的只读字段也和输入框行一样高 */
 }
 
 .ec-label {
@@ -59,6 +77,8 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  line-height: 1.4;
+  max-width: 6em; /* 防极端长的属性名把值挤没;更长的截断 */
 }
 
 .ec-input {
@@ -66,9 +86,15 @@
   border: 1px solid transparent;
   background: transparent;
   border-radius: 4px;
-  padding: 2px 6px;
+  padding: 2px 4px;
   font-size: var(--font-ui-small);
+  line-height: 1.4;
   color: var(--text-normal);
+  /* 单行:放不下时末尾省略号,悬停看全文(title),聚焦后可左右滚动编辑 */
+  height: auto;
+  min-width: 0;
+  text-overflow: ellipsis;
+  font-family: inherit;
 }
 .ec-input:hover {
   background: var(--background-modifier-hover);
@@ -82,23 +108,102 @@
 .ec-readonly {
   font-size: var(--font-ui-small);
   color: var(--text-muted);
-  padding: 2px 6px;
+  padding: 2px 4px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
+/* 分组标题:照着笔记里的三级标题走,颜色字号全跟主题 */
 .ec-group-header {
-  font-weight: 600;
-  font-size: var(--font-ui-small);
-  color: var(--text-muted);
-  margin: 14px 2px 4px;
-  padding-bottom: 2px;
+  scroll-margin-top: 56px; /* 跳转时别被吸顶目录挡住 */
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 48px 2px 14px;
+  padding-bottom: 6px;
   border-bottom: 1px solid var(--background-modifier-border);
 }
-.ec-group-header:first-child {
-  margin-top: 0;
+.ec-group-header:first-child,
+.ec-nav + .ec-group-header {
+  margin-top: 4px;
+}
+.ec-group-title {
+  font-size: var(--h3-size, 1.3em);
+  font-weight: var(--h3-weight, 600);
+  color: var(--h3-color, var(--text-normal));
+}
+.ec-group-count {
+  font-size: var(--font-ui-small);
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 吸顶分组目录:一行文字链接,像标签页 */
+.ec-nav {
+  position: sticky;
+  top: -8px; /* 抵消 .ec-root 的 padding,贴住顶边 */
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: -8px -8px 12px;
+  padding: 6px 8px;
+  background: var(--background-primary);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+.ec-root .ec-nav-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  height: auto;
+  padding: 4px 10px;
+  border: none;
+  border-radius: var(--radius-s, 4px);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  cursor: pointer;
+}
+.ec-root .ec-nav-chip:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+.ec-root .ec-nav-chip.is-active {
+  background: var(--background-modifier-active-hover);
+  color: var(--text-normal);
+}
+/* 分组和「全部」之间的竖分隔线;两侧比按钮间距多留一截,靠距离把「全部」从分组里分出来 */
+.ec-nav-sep {
+  width: 1px;
+  margin: 4px 12px;
+  background: var(--background-modifier-border);
+}
+.ec-root .ec-nav-chip .ec-group-count {
+  font-size: var(--font-ui-smaller);
 }
 
 .ec-empty {
   color: var(--text-muted);
   padding: 20px;
   text-align: center;
+}
+
+
+/* —— 视图切换下拉:突出「当前视图」(对所有 Bases 生效,不只本插件的视图)——
+   原生 .mod-active 只加粗到 500 几乎看不出;.is-selected 是键盘光标,
+   打开时总落在第一项,于是看起来像「总高亮第一个」。
+   这里让当前视图用灰底;键盘光标默认不画底色,
+   只在鼠标悬停或搜索框有字(在筛选)时才显示,避免同时亮两个。 */
+.menu.bases-toolbar-views-menu .bases-toolbar-menu-item.is-selected:not(.mod-active) {
+  background-color: transparent;
+}
+.menu.bases-toolbar-views-menu .bases-toolbar-menu-item:not(.mod-active):hover,
+.menu.bases-toolbar-views-menu:has(input:not(:placeholder-shown)) .bases-toolbar-menu-item.is-selected:not(.mod-active) {
+  background-color: var(--background-modifier-hover);
+}
+.menu.bases-toolbar-views-menu .bases-toolbar-menu-item.mod-active {
+  background-color: var(--background-modifier-hover);
 }

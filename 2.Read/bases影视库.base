@@ -14,14 +14,18 @@ formulas:
   导演: if(director, list(director).slice(0, 2).join(" / "), "")
   地区: if(country, list(country).slice(0, 2).join(" / "), "")
   记录日: if(结束时间, 结束时间, 添加时间)
+  # 影视总览用:组名前的数字只控制组的先后,editable-cards 插件显示时会去掉
+  分组: if(formula.状态 == "在看", "1|在看", if(formula.状态 == "已看", "2|已看", if(formula.状态 == "待看", "3|待看", "4|弃剧")))
+  # 影视总览排序用:待看组按豆瓣分,其余组按最近一次动静(结束→开始→添加)的日期,都是大的在前
+  排序键: if(formula.状态 == "待看", if(score, number(score), 0), number(date(if(结束时间, 结束时间, if(开始时间, 开始时间, if(添加时间, 添加时间, file.ctime)))).format("YYYYMMDD")))
 properties:
   file.name:
     displayName: 片名
-  myRating:
+  note.myRating:
     displayName: 我的评分
-  state:
+  note.state:
     displayName: 状态标记
-  添加时间:
+  note.添加时间:
     displayName: 添加
   formula.状态:
     displayName: 状态
@@ -45,33 +49,19 @@ properties:
     displayName: 地区
 views:
   - type: editable-cards
-    name: 在看
-    filters:
-      and:
-        - formula.状态 == "在看"
-    order:
-      - file.name
-      - formula.媒介
-      - formula.题材
-      - formula.导演
-      - formula.豆瓣
-      - formula.地区
-      - formula.年份
-      - state
-    sort:
-      - property: 开始时间
-        direction: DESC
-      - property: 添加时间
-        direction: DESC
-    image: note.封面
-    imageAspectRatio: 0.7
-    cardSize: 200
-    imageFit: contain
-  - type: editable-cards
-    name: 待看
-    filters:
-      and:
-        - formula.状态 == "待看"
+    name: 影视总览
+    # 以下三个是插件 editable-cards 的自定义键,只能在 YAML 里改,「属性」菜单改不到
+    groupOrders:
+      在看: [file.name, formula.媒介, formula.题材, formula.导演, formula.豆瓣, formula.地区, formula.年份, state]
+      已看: [file.name, formula.媒介, formula.题材, formula.导演, formula.豆瓣, formula.地区, formula.年份, myRating]
+      待看: [file.name, formula.媒介, formula.题材, formula.导演, formula.豆瓣, formula.地区, formula.年份]
+      弃剧: [file.name, formula.媒介, formula.题材, formula.导演, formula.豆瓣, formula.地区, formula.年份]
+    # 顶部目录「全部」:平铺所有片子
+    allOrder: [file.name, formula.媒介, formula.状态, formula.题材, formula.导演, formula.豆瓣, formula.地区, formula.年份]
+    allSort: formula.豆瓣
+    groupBy:
+      property: formula.分组
+      direction: ASC
     order:
       - file.name
       - formula.媒介
@@ -81,52 +71,11 @@ views:
       - formula.地区
       - formula.年份
     sort:
-      - property: formula.豆瓣
+      - property: formula.排序键
         direction: DESC
     image: note.封面
     imageAspectRatio: 0.7
-    cardSize: 180
-    imageFit: contain
-  - type: editable-cards
-    name: 已看
-    filters:
-      and:
-        - formula.状态 == "已看"
-    order:
-      - file.name
-      - formula.媒介
-      - formula.题材
-      - formula.导演
-      - formula.豆瓣
-      - formula.地区
-      - formula.年份
-      - myRating
-    sort:
-      - property: formula.记录日
-        direction: DESC
-    image: note.封面
-    imageAspectRatio: 0.7
-    cardSize: 180
-    imageFit: contain
-  - type: editable-cards
-    name: 弃剧
-    filters:
-      and:
-        - formula.状态 == "弃剧"
-    order:
-      - file.name
-      - formula.媒介
-      - formula.题材
-      - formula.导演
-      - formula.豆瓣
-      - formula.地区
-      - formula.年份
-    sort:
-      - property: 添加时间
-        direction: DESC
-    image: note.封面
-    imageAspectRatio: 0.7
-    cardSize: 180
+    cardSize: 160
     imageFit: contain
   - type: table
     name: 片单
@@ -182,24 +131,6 @@ views:
       - formula.地区
     sort:
       - property: datePublished
-        direction: DESC
-    image: note.封面
-    imageAspectRatio: 0.7
-    cardSize: 160
-    imageFit: contain
-  - type: editable-cards
-    name: 全部片库
-    order:
-      - file.name
-      - formula.媒介
-      - formula.状态
-      - formula.题材
-      - formula.导演
-      - formula.豆瓣
-      - formula.地区
-      - formula.年份
-    sort:
-      - property: formula.豆瓣
         direction: DESC
     image: note.封面
     imageAspectRatio: 0.7

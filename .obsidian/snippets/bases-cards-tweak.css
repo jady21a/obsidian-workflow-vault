@@ -32,3 +32,20 @@
   flex: 1;
   min-width: 0;
 }
+
+/* —— 视图切换下拉:突出「当前视图」——
+   原生 .mod-active 只加粗到 500 几乎看不出;.is-selected 是键盘光标,
+   打开时总落在第一项,于是看起来像「总高亮第一个」。
+   这里让当前视图用强调色+左竖条;键盘光标默认不画底色,
+   只在鼠标悬停或搜索框有字(在筛选)时才显示,避免同时亮两个。 */
+.menu.bases-toolbar-views-menu .bases-toolbar-menu-item.is-selected:not(.mod-active) {
+  background-color: transparent;
+}
+.menu.bases-toolbar-views-menu .bases-toolbar-menu-item:not(.mod-active):hover,
+.menu.bases-toolbar-views-menu:has(input:not(:placeholder-shown)) .bases-toolbar-menu-item.is-selected:not(.mod-active) {
+  background-color: var(--background-modifier-hover);
+}
+/* 当前视图:简约灰底,和原生悬停同色,不加强调色/竖条 */
+.menu.bases-toolbar-views-menu .bases-toolbar-menu-item.mod-active {
+  background-color: var(--background-modifier-hover);
+}

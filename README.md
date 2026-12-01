@@ -47,7 +47,7 @@ cssclasses:
 - **Book Search** — 搜书名自动抓书籍信息(首页「New Book」)
 - **Media DB** — 搜片名自动抓影视信息(首页「New Movie」，需填 OMDb Key)
 - **豆瓣** — 豆瓣条目抓取(book / movie / teleplay)
-- **Bases**（核心插件，默认开启）— `2.Read/bases图书馆.base`（在读 / 已读 / 待读 / 未读完 / 概览 / 年度书单）、`2.Read/bases影视库.base`（在看 / 待看 / 已看 / 弃剧 / 片单 / 口味对照 / 按年代）两个卡片库，卡片视图靠下方自研插件 **Editable Cards** 渲染
+- **Bases**（核心插件，默认开启）— `2.Read/bases图书馆.base`（书架总览：在读 / 已读 / 待读 / 未读完 / 概览一页分组；年度书单）、`2.Read/bases影视库.base`（影视总览：在看 / 已看 / 待看 / 弃剧一页分组；片单 / 口味对照 / 按年代）两个卡片库，卡片视图靠下方自研插件 **Editable Cards** 渲染
 
 > 三者模板已就绪（`10.Template/book&movie/`），不装也能手动填写字段, 但是一键导入更快。
 
