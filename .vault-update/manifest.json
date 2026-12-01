@@ -560,6 +560,10 @@
    "mode": "file",
    "sha": "9506ba00ca5030ac4fff2e09852677ec034a63ab"
   },
+  "2.Read/books/MakeMoneyEasy.md": {
+   "mode": "file",
+   "sha": "e38d282ed7a1a34339748283cf8357d8039cc4fd"
+  },
   "2.Read/books/人类简史.md": {
    "mode": "file",
    "sha": "f1d4cb0e7b52bc477c485cf533b06c1b0c5e6ce6"
@@ -572,6 +576,14 @@
    "mode": "file",
    "sha": "30a94e30b05a14c73f7dd4e4334aa713492f22c2"
   },
+  "2.Read/books/自私的基因.md": {
+   "mode": "file",
+   "sha": "cb75cf8e0ba9cc46cb99f6421f7d1f780f47187f"
+  },
+  "2.Read/douban/0_dimage/MakeMoneyEasy.jpg": {
+   "mode": "file",
+   "sha": "40f04fcace7b5cb446f19f73cdcd80532a35fd49"
+  },
   "2.Read/douban/0_dimage/人类简史.jpg": {
    "mode": "file",
    "sha": "2d4212bb7e752b70a2e2e5e5ddce36f72c9469bd"
@@ -583,6 +595,10 @@
   "2.Read/douban/0_dimage/纳瓦尔宝典.jpg": {
    "mode": "file",
    "sha": "403806534ecf485fa8cc628d40f16cd83ab8783f"
+  },
+  "2.Read/douban/0_dimage/自私的基因.jpg": {
+   "mode": "file",
+   "sha": "daac4438e3aabdb995bb109522711be12778ac70"
   },
   "2.Read/douban/0_dimage/调音师.jpg": {
    "mode": "file",
@@ -1186,6 +1202,9 @@
    "9506ba00ca5030ac4fff2e09852677ec034a63ab",
    "e2bd9c7403513ac7d2d271e97b6a904ae4dbcab5"
   ],
+  "2.Read/books/MakeMoneyEasy.md": [
+   "e38d282ed7a1a34339748283cf8357d8039cc4fd"
+  ],
   "2.Read/books/人类简史.md": [
    "f1d4cb0e7b52bc477c485cf533b06c1b0c5e6ce6"
   ],
@@ -1195,6 +1214,12 @@
   "2.Read/books/纳瓦尔宝典.md": [
    "30a94e30b05a14c73f7dd4e4334aa713492f22c2"
   ],
+  "2.Read/books/自私的基因.md": [
+   "cb75cf8e0ba9cc46cb99f6421f7d1f780f47187f"
+  ],
+  "2.Read/douban/0_dimage/MakeMoneyEasy.jpg": [
+   "40f04fcace7b5cb446f19f73cdcd80532a35fd49"
+  ],
   "2.Read/douban/0_dimage/人类简史.jpg": [
    "2d4212bb7e752b70a2e2e5e5ddce36f72c9469bd"
   ],
@@ -1203,6 +1228,9 @@
   ],
   "2.Read/douban/0_dimage/纳瓦尔宝典.jpg": [
    "403806534ecf485fa8cc628d40f16cd83ab8783f"
+  ],
+  "2.Read/douban/0_dimage/自私的基因.jpg": [
+   "daac4438e3aabdb995bb109522711be12778ac70"
   ],
   "2.Read/douban/0_dimage/调音师.jpg": [
    "2eb2d442df88d5fc4aa4022d125f5d5e3d1df092"
@@ -2001,7 +2029,7 @@
    "sha": "6695c701ced0ee25f8b0942c1ef50b22621943c2"
   }
  },
- "notes": "- 图书馆的卡片字段和作者自己库里的保持一致：在读、已读、待读、未读完组加上「听读」(只看 / 只听 / 先听后看 / 先看后听),在读、已读组还有「实际听读」\n- 在读组不再默认显示 currentPage;想在卡片上改页码，把 currentPage 加回在读组即可",
+ "notes": "- 图书馆新增两本示例书：自私的基因（未读完）和 MakeMoneyEasy（概览）,打开就能看到全部五个分组",
  "pkgs": {
   ".obsidian/plugins/better-word-count": "0.10.1",
   ".obsidian/plugins/calendar": "1.5.10",
@@ -2036,8 +2064,8 @@
   ".obsidian/plugins/vault-updater": "1.0.0",
   ".obsidian/themes/Minimal": "7.7.19"
  },
- "ref": "152b1d27f3cb5f2610202ab74ecacecf3e093a06",
+ "ref": "b4038a216b41a5b6c047ed9489ab77b7b6f58f91",
  "repo": "jady21a/obsidian-workflow-vault",
  "schema": 1,
- "version": "1.2.1"
+ "version": "1.2.2"
 }
