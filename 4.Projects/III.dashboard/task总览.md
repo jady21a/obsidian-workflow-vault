@@ -20,14 +20,29 @@ const ms = (d) => {
   return x ? x.toMillis() : 0;
 };
 
+function parseTry(b) {
+  if (typeof b === "string") {
+    const p = b.split("|");
+    return {
+      date: p[0]?.trim() ?? "",
+      completion: p[1]?.trim() ?? "",
+      mood: p[2]?.trim() ?? "",
+      content: p.slice(3).join("|").trim(),
+    };
+  }
+  return {
+    date: b.日期, completion: b.完成度, mood: b.心情,
+    content: b["做了什么/没做的话为什么/想法"],
+  };
+}
+
 // 把一个 page 的 try[] 展开成记录数组;try 为空时回退页面字段(唯一一处提取逻辑)
 function records(page) {
   const valid = (page.try || []).filter((b) => b != null);
   if (valid.length) {
     return valid.map((b) => ({
       page, project: page.project, sub: page["sub-project"],
-      date: b.日期, completion: b.完成度, mood: b.心情,
-      content: b["做了什么/没做的话为什么/想法"],
+      ...parseTry(b),
     }));
   }
   return [{

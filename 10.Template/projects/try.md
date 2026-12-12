@@ -131,15 +131,33 @@ const result = await new Promise((resolve) => {
 });
 if (!result) return;
 
+const clean = (s) => (s || "").trim().replace(/\|/g, "／").replace(/\s*\n\s*/g, " ");
+const note = (result.note || "").trim().replace(/\s*\n\s*/g, " ");
+const entry = `${today} | ${clean(result.completion)} | ${clean(result.mood)} | ${note}`;
+
 await app.fileManager.processFrontMatter(tfile, (fm) => {
   if (!Array.isArray(fm.try)) fm.try = [];
-  fm.try.push({
-    "日期": today,
-    "完成度": result.completion.trim() || null,
-    "心情": result.mood.trim() || null,
-    "做了什么/没做的话为什么/想法": result.note.trim() || null,
-  });
+  fm.try.push(entry);
 });
+
+// 旧版 task 笔记里的 dataviewjs 块只认对象格式，顺手自动升级为兼容版
+const latestContent = await app.vault.read(tfile);
+const oldTableRe = /const rows = \(dv\.current\(\)\.try \|\| \[\]\)\s*\.filter\([^\n]+\)\s*\.map\([^\n]+\);/;
+if (oldTableRe.test(latestContent)) {
+  const newTable = `const parseTry = (b) => {
+  if (typeof b === "string") {
+    const p = b.split("|");
+    return [p[0]?.trim() ?? "", p[1]?.trim() ?? "", p[2]?.trim() ?? "", p.slice(3).join("|").trim()];
+  }
+  if (b && (b.日期 || b["做了什么/没做的话为什么/想法"])) {
+    return [b.日期 ?? "", b.完成度 ?? "", b.心情 ?? "", b["做了什么/没做的话为什么/想法"] ?? ""];
+  }
+  return null;
+};
+
+const rows = (dv.current().try || []).map(parseTry).filter(Boolean);`;
+  await app.vault.modify(tfile, latestContent.replace(oldTableRe, newTable));
+}
 
 new Notice("已追加新的 try 记录");
 %>
