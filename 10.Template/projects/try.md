@@ -1,25 +1,36 @@
 <%*
 const tfile = app.workspace.getActiveFile();
-const content = await app.vault.read(tfile);
-
-const today = tp.date.now("YYYY-MM-DD");
-const newEntry = `- 日期: ${today}\n  完成度: \n  心情: \n  做了什么/没做的话为什么/想法: `;
-
-// 匹配 try: 后面跟着的所有列表项（- 开头或2空格缩进的行）
-// 空的情况：existing 捕获为空字符串 ""
-const tryRegex = /^(try:\n?)((?:(?:- |\s{2,}).*\n?)*)/m;
-
-if (!tryRegex.test(content)) {
-  new Notice("❌ 未找到 try: 字段，请检查 frontmatter");
+if (!tfile) {
+  new Notice("未找到当前文件");
   return;
 }
 
-const updated = content.replace(tryRegex, (match, key, existing) => {
-  // 空时 existing = ""，直接拼接；非空时确保换行符存在
-  const separator = (existing === "" || existing.endsWith("\n")) ? "" : "\n";
-  return `${key}${existing}${separator}${newEntry}\n`;
+const content = await app.vault.read(tfile);
+if (!/^try:/m.test(content)) {
+  new Notice("未找到 try: 字段，请检查 frontmatter");
+  return;
+}
+
+const completion = await tp.system.prompt("完成度（可留空，Esc 取消）", "");
+if (completion === null) return;
+
+const mood = await tp.system.prompt("心情（可留空，Esc 取消）", "");
+if (mood === null) return;
+
+const note = await tp.system.prompt("做了什么 / 没做的话为什么 / 想法（可留空，Esc 取消）", "");
+if (note === null) return;
+
+const today = tp.date.now("YYYY-MM-DD");
+
+await app.fileManager.processFrontMatter(tfile, (fm) => {
+  if (!Array.isArray(fm.try)) fm.try = [];
+  fm.try.push({
+    "日期": today,
+    "完成度": completion.trim() || null,
+    "心情": mood.trim() || null,
+    "做了什么/没做的话为什么/想法": note.trim() || null,
+  });
 });
 
-await app.vault.modify(tfile, updated);
-new Notice("✅ 已追加新的 try 记录");
+new Notice("已追加新的 try 记录");
 %>
