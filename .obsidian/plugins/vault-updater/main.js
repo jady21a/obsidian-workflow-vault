@@ -217,12 +217,21 @@ const BACKS_UP = new Set(["update", "pkg-update", "merge", "remove", "enable-plu
  * io additionally needs: write(path, bytes), remove(path)
  * Downloads everything first; if any download fails nothing is written.
  */
-async function applyPlan(io, remote, actions, fetchRemote, stamp) {
+async function applyPlan(io, remote, actions, fetchRemote, stamp, onProgress = () => {}) {
   const backupRoot = `${BACKUP_DIR}/${stamp}`;
   const todo = actions.filter((a) => WRITES.has(a.kind));
-  for (const a of todo) {
-    if (NEEDS_DOWNLOAD.has(a.kind) && !a.bytes) a.bytes = await fetchRemote(a.path, a.sha);
-  }
+  const queue = todo.filter((a) => NEEDS_DOWNLOAD.has(a.kind) && !a.bytes);
+  const total = queue.length;
+  let done = 0;
+  onProgress(0, total);
+  const worker = async () => {
+    for (let a = queue.shift(); a; a = queue.shift()) {
+      a.bytes = await fetchRemote(a.path, a.sha);
+      onProgress(++done, total);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(6, total) }, worker));
+  onProgress(total, total);
   const failed = [];
   for (const a of todo) {
     try {
@@ -317,18 +326,28 @@ function urlsFor(ref, path) {
   ];
 }
 
-async function getBytes(urls) {
-  let last;
-  for (const url of urls) {
-    try {
-      const r = await requestUrl({ url, throw: false });
-      if (r.status === 200) return new Uint8Array(r.arrayBuffer);
-      last = `HTTP ${r.status}`;
-    } catch (e) {
-      last = String((e && e.message) || e);
-    }
+// Ask every mirror at once and take the first good answer: GitHub raw and jsDelivr
+// are each sometimes slow (2-15 s per file from mainland China), rarely both.
+async function getBytes(urls, check = async () => true) {
+  const one = (url) => new Promise((resolve, reject) => {
+    const timer = window.setTimeout(() => reject(new Error("超时")), 90000);
+    requestUrl({ url, throw: false }).then(async (r) => {
+      window.clearTimeout(timer);
+      if (r.status !== 200) return reject(new Error(`HTTP ${r.status}`));
+      const bytes = new Uint8Array(r.arrayBuffer);
+      if (!(await check(bytes))) return reject(new Error("内容校验不通过"));
+      resolve(bytes);
+    }, (e) => {
+      window.clearTimeout(timer);
+      reject(e);
+    });
+  });
+  try {
+    return await Promise.any(urls.map(one));
+  } catch (e) {
+    const why = (e.errors || [e]).map((x) => String((x && x.message) || x)).join(" / ");
+    throw new Error(`下载失败(${why})`);
   }
-  throw new Error(`下载失败(${last})`);
 }
 
 class VaultIO {
@@ -474,7 +493,9 @@ class VaultUpdaterPlugin extends Plugin {
       `https://raw.githubusercontent.com/${REPO}/main/${MANIFEST_PATH}`,
       `https://cdn.jsdelivr.net/gh/${REPO}@main/${MANIFEST_PATH}`,
     ];
-    const m = JSON.parse(dec.decode(await getBytes(urls)));
+    const m = JSON.parse(dec.decode(await getBytes(urls, async (b) => {
+      try { return !!JSON.parse(dec.decode(b)).version; } catch (e) { return false; }
+    })));
     if (m.schema !== 1 || !m.files || !m.ref) throw new Error("清单格式不认识,请先更新本插件");
     return m;
   }
@@ -514,8 +535,12 @@ class VaultUpdaterPlugin extends Plugin {
     const cache = new Map();
     const fetchRemote = async (path, sha) => {
       if (cache.has(path)) return cache.get(path);
-      const bytes = await getBytes(urlsFor(remote.ref, path));
-      if ((await gitBlobSha(bytes)) !== sha) throw new Error(`${path} 下载内容校验不通过`);
+      let bytes;
+      try {
+        bytes = await getBytes(urlsFor(remote.ref, path), async (b) => (await gitBlobSha(b)) === sha);
+      } catch (e) {
+        throw new Error(`${path}:${e.message}`);
+      }
       cache.set(path, bytes);
       return bytes;
     };
@@ -541,10 +566,12 @@ class VaultUpdaterPlugin extends Plugin {
       remote, fromVersion, actions,
       onConfirm: async () => {
         const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
-        const n = new Notice("正在下载并更新…", 0);
+        const n = new Notice("正在下载新版文件…", 0);
         let result;
         try {
-          result = await applyPlan(io, remote, actions, fetchRemote, stamp);
+          result = await applyPlan(io, remote, actions, fetchRemote, stamp, (done, total) => {
+            n.setMessage(done < total ? `正在下载新版文件 ${done}/${total}…` : "下载完成，正在写入…");
+          });
         } catch (e) {
           n.hide();
           new Notice(`没有改动任何文件:${e.message}`, 10000);
