@@ -6,7 +6,7 @@
     "format": "YYYY-MM-DD",
     "folder": "5.todo/date",
     "enabled": true,
-    "template": "10.Template/todo/daily"
+    "template": "10.Template/todo/daily.md"
   },
   "weekly": {
     "format": "gggg-[W]ww",

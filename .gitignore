@@ -40,3 +40,11 @@ CLAUDE.md
 # ── 模板库更新的本地产物(备份 / 另存的新版,只属于这台机器) ──
 .vault-update/backup/
 _模板库更新/
+.obsidian/plugins/vault-updater/data.json
+
+# ── 移动端配置的本地运行状态(不随模板分发) ──
+.obsidian-mobile/workspace.json
+.obsidian-mobile/workspace-mobile.json
+.obsidian-mobile/plugins/*/data.json
+.obsidian-mobile/plugins/learning-system/data/
+.obsidian-mobile/plugins/*/.hotreload
