@@ -2,7 +2,7 @@
  "files": {
   ".gitignore": {
    "mode": "file",
-   "sha": "94f8543539e0764410808eac7db2e2ce1a9aed45"
+   "sha": "c7e6e0481dbe1c258e0357fc2c6a8c7bf1f7864b"
   },
   ".obsidian-mobile/app.json": {
    "mode": "file",
@@ -190,7 +190,7 @@
   },
   ".obsidian/community-plugins.json": {
    "mode": "json",
-   "sha": "fc84c193a01f04d897994b5c2c4863744beff56e"
+   "sha": "ac6c6faf95c2586a08cd74b4522aea4b2e244768"
   },
   ".obsidian/core-plugins.json": {
    "mode": "json",
@@ -344,30 +344,6 @@
    "mode": "pkg",
    "sha": "843f56ac5b00b96ac77a26a9b9884e4799b7bc56"
   },
-  ".obsidian/plugins/mousewheel-image-zoom/main.js": {
-   "mode": "pkg",
-   "sha": "742e4d746e7aabfd45a1003d91844a86afc568c7"
-  },
-  ".obsidian/plugins/mousewheel-image-zoom/manifest.json": {
-   "mode": "pkg",
-   "sha": "be88de8cea23f4548050d2686f593b74c6f338b1"
-  },
-  ".obsidian/plugins/obsidian-book-search-plugin/data.json": {
-   "mode": "json",
-   "sha": "88373b11886dccd6530f4082476364d09e9616e2"
-  },
-  ".obsidian/plugins/obsidian-book-search-plugin/main.js": {
-   "mode": "pkg",
-   "sha": "030e76822693928c71549e62923e77b975fde2bd"
-  },
-  ".obsidian/plugins/obsidian-book-search-plugin/manifest.json": {
-   "mode": "pkg",
-   "sha": "d7ae7d5edbf82db7d60c78ba3e11915177eeb10a"
-  },
-  ".obsidian/plugins/obsidian-book-search-plugin/styles.css": {
-   "mode": "pkg",
-   "sha": "99393130151d27b3da0dcfa71ef0cb380958b5ea"
-  },
   ".obsidian/plugins/obsidian-douban-plugin/data.json": {
    "mode": "json",
    "sha": "e078fa6d2e324916ed8877a60392eb72edaa5c32"
@@ -435,18 +411,6 @@
   ".obsidian/plugins/obsidian-icon-folder/styles.css": {
    "mode": "pkg",
    "sha": "a74fdd4404330d47dc6392a3bdfffffaa53d4c2a"
-  },
-  ".obsidian/plugins/obsidian-media-db-plugin/main.js": {
-   "mode": "pkg",
-   "sha": "f4f04e154e6798e48dd4e53e35c6ced00e16dc32"
-  },
-  ".obsidian/plugins/obsidian-media-db-plugin/manifest.json": {
-   "mode": "pkg",
-   "sha": "a8d101ff53df2782c8cb2be9e157fed22ab5f547"
-  },
-  ".obsidian/plugins/obsidian-media-db-plugin/styles.css": {
-   "mode": "pkg",
-   "sha": "6d4bb8da2c7250636bf35db1960033d8c6672621"
   },
   ".obsidian/plugins/obsidian-mindmap-nextgen/data.json": {
    "mode": "json",
@@ -526,7 +490,7 @@
   },
   ".obsidian/plugins/periodic-notes/data.json": {
    "mode": "json",
-   "sha": "ca34459a4d6106fd81af391cc1c40a8fc7771be3"
+   "sha": "0a9c5ed7f4e7754e0c26c02f61343cb07c9aa16b"
   },
   ".obsidian/plugins/periodic-notes/main.js": {
    "mode": "pkg",
@@ -539,18 +503,6 @@
   ".obsidian/plugins/periodic-notes/styles.css": {
    "mode": "pkg",
    "sha": "d388888f731ad3ea9654b2d9655ac8b2185e6778"
-  },
-  ".obsidian/plugins/quickadd/main.js": {
-   "mode": "pkg",
-   "sha": "ad612cf76c646246a3720043eb062f59ae64141d"
-  },
-  ".obsidian/plugins/quickadd/manifest.json": {
-   "mode": "pkg",
-   "sha": "6d8e7ea3e9d2b5ce44273f913496a8f9ec1c3b84"
-  },
-  ".obsidian/plugins/quickadd/styles.css": {
-   "mode": "pkg",
-   "sha": "42e8274b5372c619843f39329be03b8200b1ecba"
   },
   ".obsidian/plugins/recent-files-obsidian/main.js": {
    "mode": "pkg",
@@ -654,7 +606,7 @@
   },
   ".obsidian/vault-stats.json": {
    "mode": "seed",
-   "sha": "53be119d601096bf283e7f5a82a7cf3cc577572b"
+   "sha": "9d2268d18fc0083627f0cffda7aa2ae49ef15271"
   },
   "1.Rough/0-fleeting.md": {
    "mode": "file",
@@ -706,7 +658,7 @@
   },
   "10.Template/todo/daily.md": {
    "mode": "file",
-   "sha": "f20c433c61aee5afc7b9b5358256f6a7004eda70"
+   "sha": "56c96bed1bd8df66219bfd4c6c7411776a364db8"
   },
   "11.Excalidraw/README.md": {
    "mode": "file",
@@ -722,7 +674,7 @@
   },
   "2.Read/README.md": {
    "mode": "file",
-   "sha": "16d0319b8613399518d4f7ba16f660843d591afe"
+   "sha": "8bbbf33e43e153f9a08f600c99409a0d0be4c3d7"
   },
   "2.Read/assets/Pasted image 20260624184301.png": {
    "mode": "file",
@@ -784,14 +736,6 @@
    "mode": "file",
    "sha": "837db9153780aa5edb0efc71e9b81e8d1f8c5ce9"
   },
-  "2.Read/书架.md": {
-   "mode": "file",
-   "sha": "15be55003998c11b0fb7db2f71ec1474ba90475e"
-  },
-  "2.Read/观影库.md": {
-   "mode": "file",
-   "sha": "b8239b21c15ed01b9e2f4a0eae3759853ed3fa64"
-  },
   "3.learn/AI/示例-提示词工程入门.md": {
    "mode": "file",
    "sha": "4c7a035583cd8d2691ad622c3384ee2842198164"
@@ -839,6 +783,10 @@
   "5.todo/README.md": {
    "mode": "file",
    "sha": "6c1d4d0fa8ce48fb05104493aa548c4646eaeb21"
+  },
+  "5.todo/before/积压池.md": {
+   "mode": "file",
+   "sha": "f8055f239918dde7acd5a940def2a17c72a10d34"
   },
   "5.todo/date/2026-06-21.md": {
    "mode": "file",
@@ -908,7 +856,8 @@
    "54e9a9fb3070496d505d73b46b16ce05ad4e6edf",
    "736dc423c347408786ea0a3de8ad9e97545b812b",
    "94f8543539e0764410808eac7db2e2ce1a9aed45",
-   "993b927fdebe4368e97f16ce27e49bb8457bbeba"
+   "993b927fdebe4368e97f16ce27e49bb8457bbeba",
+   "c7e6e0481dbe1c258e0357fc2c6a8c7bf1f7864b"
   ],
   ".obsidian-mobile/app.json": [
    "c49eac6ff3a8eab49fb39d98015bfd25c85bbd18"
@@ -1052,6 +1001,7 @@
   ],
   ".obsidian/community-plugins.json": [
    "86f1c381f4eda67185334d99051e9cc432cd9489",
+   "ac6c6faf95c2586a08cd74b4522aea4b2e244768",
    "aeaea4f6efe5d9ee74f67aa42166a22cf85a49a8",
    "cf3585db5cd1d0342b15f37b2b30918e7f65c285",
    "fc84c193a01f04d897994b5c2c4863744beff56e"
@@ -1315,6 +1265,7 @@
    "79bc1745b63d201806eefb0ed99026d706140e3f"
   ],
   ".obsidian/plugins/periodic-notes/data.json": [
+   "0a9c5ed7f4e7754e0c26c02f61343cb07c9aa16b",
    "6342a6b45a6adc9cf29dafc53ef6f0904ffbb384",
    "ca34459a4d6106fd81af391cc1c40a8fc7771be3"
   ],
@@ -1436,6 +1387,7 @@
   ".obsidian/vault-stats.json": [
    "53be119d601096bf283e7f5a82a7cf3cc577572b",
    "554dbd489aff119e4356e9c1c1bfd12bdf1288b3",
+   "9d2268d18fc0083627f0cffda7aa2ae49ef15271",
    "f262c6b5f472f26fd8f43cdb90feaafa494e1c45",
    "f3a6b4a5137e7ecd9411c590a8467922b46c6514"
   ],
@@ -1488,6 +1440,7 @@
    "da4f05bccca31d356f2a0e76fc73a24d6bd9b2de"
   ],
   "10.Template/todo/daily.md": [
+   "56c96bed1bd8df66219bfd4c6c7411776a364db8",
    "f20c433c61aee5afc7b9b5358256f6a7004eda70"
   ],
   "10.Template/todo/weekly.md": [
@@ -1505,6 +1458,7 @@
   "2.Read/README.md": [
    "16d0319b8613399518d4f7ba16f660843d591afe",
    "81e4c3f5b6344d5d33611b4b9a154feb78622598",
+   "8bbbf33e43e153f9a08f600c99409a0d0be4c3d7",
    "c574b0fed711ed7f763e30fbc2c21e1223b692f8"
   ],
   "2.Read/assets/Pasted image 20260624184301.png": [
@@ -1609,6 +1563,9 @@
   ],
   "5.todo/README.md": [
    "6c1d4d0fa8ce48fb05104493aa548c4646eaeb21"
+  ],
+  "5.todo/before/积压池.md": [
+   "f8055f239918dde7acd5a940def2a17c72a10d34"
   ],
   "5.todo/date/2026-06-21.md": [
    "c3aa2618f7452337a0974aaf6aeb0a511a11484e"
@@ -2355,7 +2312,7 @@
    "sha": "6695c701ced0ee25f8b0942c1ef50b22621943c2"
   }
  },
- "notes": "v1.2.3\n- 新增轻量手机配置和静态手机首页，手机配置保留 10 个常用插件。\n- 修正日记模板路径；更新器改为并发下载，并校验镜像文件。\n- try 记录新增表单录入和纯文本保存，任务模板与看板兼容旧记录。\n\n首次使用手机配置：在 Obsidian 设置里把“覆盖配置文件夹”设为 `.obsidian-mobile`，再到 Homepage 插件设置中选择 `homepage-mobile`。插件数据不随版本发布；请在桌面端运行 Vault Updater，再让 iCloud 同步到手机。",
+ "notes": "v1.2.3\n- 新增轻量手机配置和静态手机首页，手机配置保留 10 个常用插件。\n- 移除 4 个不再使用的插件（mousewheel-image-zoom、book-search、media-db、quickadd）以及旧版 Dataview 书架与观影库页面。\n- 升级日记模板 daily.md（子任务块整体继承、超 30 天延续目标自动移入积压池、缩小 scheduled 扫描范围），并修正日记模板路径。\n- 更新器改为并发下载并校验镜像文件；try 记录新增表单录入和纯文本保存，任务模板与看板兼容旧记录。\n\n首次使用手机配置：在 Obsidian 设置里把“覆盖配置文件夹”设为 `.obsidian-mobile`，再到 Homepage 插件设置中选择 `homepage-mobile`。插件数据不随版本发布；请在桌面端运行 Vault Updater，再让 iCloud 同步到手机。",
  "pkgs": {
   ".obsidian/plugins/better-word-count": "0.10.1",
   ".obsidian/plugins/calendar": "1.5.10",
@@ -2367,14 +2324,11 @@
   ".obsidian/plugins/inline-task-edit": "0.1.0",
   ".obsidian/plugins/jz-paste-optimizer": "1.0.0",
   ".obsidian/plugins/learning-system": "0.2.1",
-  ".obsidian/plugins/mousewheel-image-zoom": "1.0.22",
-  ".obsidian/plugins/obsidian-book-search-plugin": "0.7.5",
   ".obsidian/plugins/obsidian-douban-plugin": "2.3.1",
   ".obsidian/plugins/obsidian-echarts": "0.0.3",
   ".obsidian/plugins/obsidian-excalidraw-plugin": "2.12.4",
   ".obsidian/plugins/obsidian-focus-plugin": "1.3.2",
   ".obsidian/plugins/obsidian-icon-folder": "2.14.7",
-  ".obsidian/plugins/obsidian-media-db-plugin": "0.8.0",
   ".obsidian/plugins/obsidian-mindmap-nextgen": "1.15.1",
   ".obsidian/plugins/obsidian-quiet-outline": "0.4.4",
   ".obsidian/plugins/obsidian-tasks-plugin": "7.22.0",
@@ -2382,7 +2336,6 @@
   ".obsidian/plugins/open-in-new-tab": "1.0.9",
   ".obsidian/plugins/oz-clear-unused-images": "1.1.1",
   ".obsidian/plugins/periodic-notes": "0.0.17",
-  ".obsidian/plugins/quickadd": "2.12.0",
   ".obsidian/plugins/recent-files-obsidian": "1.7.4",
   ".obsidian/plugins/remember-cursor-position": "1.0.9",
   ".obsidian/plugins/shortcuts-extender": "2.2.0",
@@ -2390,7 +2343,7 @@
   ".obsidian/plugins/vault-updater": "1.0.1",
   ".obsidian/themes/Minimal": "7.7.19"
  },
- "ref": "4827f6109321251bd01bc67cbd4c8f645e88ccf6",
+ "ref": "543233beb610c50d697d0f74dd4313faf2ae6b90",
  "repo": "jady21a/obsidian-workflow-vault",
  "schema": 1,
  "version": "1.2.3"
