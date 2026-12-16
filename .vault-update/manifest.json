@@ -4,6 +4,182 @@
    "mode": "file",
    "sha": "94f8543539e0764410808eac7db2e2ce1a9aed45"
   },
+  ".obsidian-mobile/app.json": {
+   "mode": "file",
+   "sha": "c49eac6ff3a8eab49fb39d98015bfd25c85bbd18"
+  },
+  ".obsidian-mobile/appearance.json": {
+   "mode": "file",
+   "sha": "159a1d5b4c46d91edc970cf89d95fc6f6761eddc"
+  },
+  ".obsidian-mobile/community-plugins.json": {
+   "mode": "file",
+   "sha": "4bcb8aba0e9256c4b8d0f5e81816b9ac5e17a4fc"
+  },
+  ".obsidian-mobile/core-plugins.json": {
+   "mode": "file",
+   "sha": "045de9e2322ff433b65f5926369bc7ec0c43b3b3"
+  },
+  ".obsidian-mobile/daily-notes.json": {
+   "mode": "file",
+   "sha": "1e17e355f32f36f116921c90f0feaa25ddcb0154"
+  },
+  ".obsidian-mobile/plugins/calendar/main.js": {
+   "mode": "file",
+   "sha": "ed6cea3c8bb17c873403edaeaa93706f2e68c65b"
+  },
+  ".obsidian-mobile/plugins/calendar/manifest.json": {
+   "mode": "file",
+   "sha": "028bfa5077de882fa2a945c4917dc08ccd04f906"
+  },
+  ".obsidian-mobile/plugins/dataview/main.js": {
+   "mode": "file",
+   "sha": "898d702aef3658acfb9ea6deaf60ba2b63e26adf"
+  },
+  ".obsidian-mobile/plugins/dataview/manifest.json": {
+   "mode": "file",
+   "sha": "926b2a6dbedec6fe29fb7a37f8448c4beb376a65"
+  },
+  ".obsidian-mobile/plugins/dataview/styles.css": {
+   "mode": "file",
+   "sha": "618821aa159c9c801eafe7bd002e0a4253302660"
+  },
+  ".obsidian-mobile/plugins/editable-cards/main.js": {
+   "mode": "file",
+   "sha": "e355265420b57b5ec09d9c0a7d1441e40141750f"
+  },
+  ".obsidian-mobile/plugins/editable-cards/manifest.json": {
+   "mode": "file",
+   "sha": "9e07b7d76e5c596548423efec22f998bbb7c5732"
+  },
+  ".obsidian-mobile/plugins/editable-cards/styles.css": {
+   "mode": "file",
+   "sha": "56b03303e93b4fc72d4347fc668ce7f60ee9463c"
+  },
+  ".obsidian-mobile/plugins/homepage/main.js": {
+   "mode": "file",
+   "sha": "7555b93ba41b974c13dbf6ab1f7ae762e3755810"
+  },
+  ".obsidian-mobile/plugins/homepage/manifest.json": {
+   "mode": "file",
+   "sha": "330a80ce3bbb4826cee8597323c016426dcb8b9c"
+  },
+  ".obsidian-mobile/plugins/homepage/styles.css": {
+   "mode": "file",
+   "sha": "f190b08d7b3c0ed36fd714a9e990df15dc4b8ca9"
+  },
+  ".obsidian-mobile/plugins/inline-task-edit/main.js": {
+   "mode": "file",
+   "sha": "2047917b3cc0132d0a8da0b91709eb27195cc832"
+  },
+  ".obsidian-mobile/plugins/inline-task-edit/manifest.json": {
+   "mode": "file",
+   "sha": "4115c7c469e4078e36191d4fb73bbf9c180cf095"
+  },
+  ".obsidian-mobile/plugins/inline-task-edit/styles.css": {
+   "mode": "file",
+   "sha": "49eebb3cebaaae5a1b62757d5bbe968e4517c575"
+  },
+  ".obsidian-mobile/plugins/learning-system/main.js": {
+   "mode": "file",
+   "sha": "853a28ca52bf87862babeddb61c62f4915801c9d"
+  },
+  ".obsidian-mobile/plugins/learning-system/manifest.json": {
+   "mode": "file",
+   "sha": "9756ad3489b8d96c4e98c0b048bd6042ee436d1d"
+  },
+  ".obsidian-mobile/plugins/learning-system/styles.css": {
+   "mode": "file",
+   "sha": "843f56ac5b00b96ac77a26a9b9884e4799b7bc56"
+  },
+  ".obsidian-mobile/plugins/obsidian-tasks-plugin/main.js": {
+   "mode": "file",
+   "sha": "4b1517b9d41833aaddf5bd6483dbe81c18dd7771"
+  },
+  ".obsidian-mobile/plugins/obsidian-tasks-plugin/manifest.json": {
+   "mode": "file",
+   "sha": "3dc855f650acd243d179d40dc44d47a56ac2534d"
+  },
+  ".obsidian-mobile/plugins/obsidian-tasks-plugin/styles.css": {
+   "mode": "file",
+   "sha": "d2af268d586ff1f2e57717f4b298bff8daf78b98"
+  },
+  ".obsidian-mobile/plugins/periodic-notes/main.js": {
+   "mode": "file",
+   "sha": "64325e69b78111c3d0d6f12a724dd0a0dc430ba4"
+  },
+  ".obsidian-mobile/plugins/periodic-notes/manifest.json": {
+   "mode": "file",
+   "sha": "f34394e8cc8ef3cc82966cfd2e8560942e630e0b"
+  },
+  ".obsidian-mobile/plugins/periodic-notes/styles.css": {
+   "mode": "file",
+   "sha": "d388888f731ad3ea9654b2d9655ac8b2185e6778"
+  },
+  ".obsidian-mobile/plugins/recent-files-obsidian/main.js": {
+   "mode": "file",
+   "sha": "a70e7604043e4fcafdfd8ab424dbf51d6f70509f"
+  },
+  ".obsidian-mobile/plugins/recent-files-obsidian/manifest.json": {
+   "mode": "file",
+   "sha": "3f5c64b2cd30f5219a17c4fa28b7d003f2e1bf7b"
+  },
+  ".obsidian-mobile/plugins/recent-files-obsidian/styles.css": {
+   "mode": "file",
+   "sha": "87e0c2d98f37cd7129fe10368af75b423ea22230"
+  },
+  ".obsidian-mobile/plugins/templater-obsidian/main.js": {
+   "mode": "file",
+   "sha": "3d4fd89684df6a043fd6f7396995522f79a4c765"
+  },
+  ".obsidian-mobile/plugins/templater-obsidian/manifest.json": {
+   "mode": "file",
+   "sha": "b2b3fdb41a80c74851f02674fc1065a570359086"
+  },
+  ".obsidian-mobile/plugins/templater-obsidian/styles.css": {
+   "mode": "file",
+   "sha": "36aa4fac1ea65dc94a3fba43a0400bb6a7062899"
+  },
+  ".obsidian-mobile/snippets/MCL Gallery Cards.css": {
+   "mode": "file",
+   "sha": "f416761edb0fb4a0210f215e3a06ed1ecc49dc2f"
+  },
+  ".obsidian-mobile/snippets/MCL Multi Column.css": {
+   "mode": "file",
+   "sha": "7b0649b81ec557d5b76f17be22701a9758cda859"
+  },
+  ".obsidian-mobile/snippets/bases-cards-tweak.css": {
+   "mode": "file",
+   "sha": "976e50a953768360fc599f4bbab63075c3eee7c4"
+  },
+  ".obsidian-mobile/snippets/centered.css": {
+   "mode": "file",
+   "sha": "dc326653c4ef4c9c7c1d8721d83d495961a84e53"
+  },
+  ".obsidian-mobile/snippets/compact-tasks.css": {
+   "mode": "file",
+   "sha": "dbb6d0511e340b63056d0fad2208a33a151a7500"
+  },
+  ".obsidian-mobile/snippets/dataview-compact.css": {
+   "mode": "file",
+   "sha": "c2b1c6240c928b1ae7678f950aec098d3d52860f"
+  },
+  ".obsidian-mobile/snippets/homepage-columns.css": {
+   "mode": "file",
+   "sha": "c886f68d070aad84cc0c640d512597c40d09be26"
+  },
+  ".obsidian-mobile/themes/Minimal/manifest.json": {
+   "mode": "file",
+   "sha": "9079bf70144e9b704970dc2b9b7467f3831267cf"
+  },
+  ".obsidian-mobile/themes/Minimal/theme.css": {
+   "mode": "file",
+   "sha": "306c92f2681606194a24142a1367a73e194e3e4d"
+  },
+  ".obsidian-mobile/types.json": {
+   "mode": "file",
+   "sha": "472293f99f70cc2b6565ecb4154f92cb86a6c8f6"
+  },
   ".obsidian/app.json": {
    "mode": "json",
    "sha": "abef2ddf5b567ce10e54c12827c04ea4cae64425"
@@ -22,7 +198,7 @@
   },
   ".obsidian/daily-notes.json": {
    "mode": "json",
-   "sha": "a2885f3b82a6dffba2fe8e4e729977632cc924f9"
+   "sha": "d9af2eb7764746a70fd18c7d7ba9caee419c524c"
   },
   ".obsidian/graph.json": {
    "mode": "json",
@@ -422,11 +598,11 @@
   },
   ".obsidian/plugins/vault-updater/main.js": {
    "mode": "pkg",
-   "sha": "a86ea452346eb2ac350c51047bbcdc6b71055ec0"
+   "sha": "d0801deff91b1eed75a1fcffba24ecf104fecc0c"
   },
   ".obsidian/plugins/vault-updater/manifest.json": {
    "mode": "pkg",
-   "sha": "420f4de0216d2e1a3e477cf7819297b414894b48"
+   "sha": "283351ea3d08bacfa3ad448f5adffb37ee526b6b"
   },
   ".obsidian/scripts/wordheat_index.py": {
    "mode": "file",
@@ -474,7 +650,7 @@
   },
   ".obsidian/types.json": {
    "mode": "json",
-   "sha": "ef9d3b40821736cfc6b449f5994dbb14ab0036c9"
+   "sha": "9921b8425717762d30b519e2e8ead09de2e10409"
   },
   ".obsidian/vault-stats.json": {
    "mode": "seed",
@@ -522,11 +698,11 @@
   },
   "10.Template/projects/task - template.md": {
    "mode": "file",
-   "sha": "b7bceb5cd1ab2dc14c8611f45c5d8d128fe1ec25"
+   "sha": "477e9ed6217141208d66e0eb58b8c1608f93f691"
   },
   "10.Template/projects/try.md": {
    "mode": "file",
-   "sha": "da4f05bccca31d356f2a0e76fc73a24d6bd9b2de"
+   "sha": "3cc293b3c1b614353cf8e80e276d57bc28fd1450"
   },
   "10.Template/todo/daily.md": {
    "mode": "file",
@@ -634,7 +810,7 @@
   },
   "4.Projects/II.tasks/a1-001-第一个task.md": {
    "mode": "file",
-   "sha": "7150348cc4c267b48d9d7cb41a874b80bad34124"
+   "sha": "3b0e57d3e46dcc1c7786dee03720568c9d06ddaf"
   },
   "4.Projects/II.tasks/d2-001-演示task.md": {
    "mode": "file",
@@ -642,11 +818,11 @@
   },
   "4.Projects/III.dashboard/task总览.md": {
    "mode": "file",
-   "sha": "29f2a06c2688f3609091a97453bd2670201f948b"
+   "sha": "cd5a84db4ee2fdf38bd7684a5c305920a74398b4"
   },
   "4.Projects/III.dashboard/项目总览.md": {
    "mode": "file",
-   "sha": "c20cbdb2143db2638d890121dfad10a6415728cc"
+   "sha": "b8ccf2fc59414356e4c3ddbefdeccf205eefdfb3"
   },
   "4.Projects/README.md": {
    "mode": "file",
@@ -712,6 +888,10 @@
    "mode": "file",
    "sha": "bda661630d9bd51fa30cb7bb194c3b2d46fd9361"
   },
+  "homepage-mobile.md": {
+   "mode": "file",
+   "sha": "8760f50c4782630037dff4e203641cd6395d1bf8"
+  },
   "homepage.md": {
    "mode": "file",
    "sha": "0d16f2e3bd9a3ffa71d96bc415fa603057a29ae9"
@@ -729,6 +909,138 @@
    "736dc423c347408786ea0a3de8ad9e97545b812b",
    "94f8543539e0764410808eac7db2e2ce1a9aed45",
    "993b927fdebe4368e97f16ce27e49bb8457bbeba"
+  ],
+  ".obsidian-mobile/app.json": [
+   "c49eac6ff3a8eab49fb39d98015bfd25c85bbd18"
+  ],
+  ".obsidian-mobile/appearance.json": [
+   "159a1d5b4c46d91edc970cf89d95fc6f6761eddc"
+  ],
+  ".obsidian-mobile/community-plugins.json": [
+   "4bcb8aba0e9256c4b8d0f5e81816b9ac5e17a4fc"
+  ],
+  ".obsidian-mobile/core-plugins.json": [
+   "045de9e2322ff433b65f5926369bc7ec0c43b3b3"
+  ],
+  ".obsidian-mobile/daily-notes.json": [
+   "1e17e355f32f36f116921c90f0feaa25ddcb0154"
+  ],
+  ".obsidian-mobile/plugins/calendar/main.js": [
+   "ed6cea3c8bb17c873403edaeaa93706f2e68c65b"
+  ],
+  ".obsidian-mobile/plugins/calendar/manifest.json": [
+   "028bfa5077de882fa2a945c4917dc08ccd04f906"
+  ],
+  ".obsidian-mobile/plugins/dataview/main.js": [
+   "898d702aef3658acfb9ea6deaf60ba2b63e26adf"
+  ],
+  ".obsidian-mobile/plugins/dataview/manifest.json": [
+   "926b2a6dbedec6fe29fb7a37f8448c4beb376a65"
+  ],
+  ".obsidian-mobile/plugins/dataview/styles.css": [
+   "618821aa159c9c801eafe7bd002e0a4253302660"
+  ],
+  ".obsidian-mobile/plugins/editable-cards/main.js": [
+   "e355265420b57b5ec09d9c0a7d1441e40141750f"
+  ],
+  ".obsidian-mobile/plugins/editable-cards/manifest.json": [
+   "9e07b7d76e5c596548423efec22f998bbb7c5732"
+  ],
+  ".obsidian-mobile/plugins/editable-cards/styles.css": [
+   "56b03303e93b4fc72d4347fc668ce7f60ee9463c"
+  ],
+  ".obsidian-mobile/plugins/homepage/main.js": [
+   "7555b93ba41b974c13dbf6ab1f7ae762e3755810"
+  ],
+  ".obsidian-mobile/plugins/homepage/manifest.json": [
+   "330a80ce3bbb4826cee8597323c016426dcb8b9c"
+  ],
+  ".obsidian-mobile/plugins/homepage/styles.css": [
+   "f190b08d7b3c0ed36fd714a9e990df15dc4b8ca9"
+  ],
+  ".obsidian-mobile/plugins/inline-task-edit/main.js": [
+   "2047917b3cc0132d0a8da0b91709eb27195cc832"
+  ],
+  ".obsidian-mobile/plugins/inline-task-edit/manifest.json": [
+   "4115c7c469e4078e36191d4fb73bbf9c180cf095"
+  ],
+  ".obsidian-mobile/plugins/inline-task-edit/styles.css": [
+   "49eebb3cebaaae5a1b62757d5bbe968e4517c575"
+  ],
+  ".obsidian-mobile/plugins/learning-system/main.js": [
+   "853a28ca52bf87862babeddb61c62f4915801c9d"
+  ],
+  ".obsidian-mobile/plugins/learning-system/manifest.json": [
+   "9756ad3489b8d96c4e98c0b048bd6042ee436d1d"
+  ],
+  ".obsidian-mobile/plugins/learning-system/styles.css": [
+   "843f56ac5b00b96ac77a26a9b9884e4799b7bc56"
+  ],
+  ".obsidian-mobile/plugins/obsidian-tasks-plugin/main.js": [
+   "4b1517b9d41833aaddf5bd6483dbe81c18dd7771"
+  ],
+  ".obsidian-mobile/plugins/obsidian-tasks-plugin/manifest.json": [
+   "3dc855f650acd243d179d40dc44d47a56ac2534d"
+  ],
+  ".obsidian-mobile/plugins/obsidian-tasks-plugin/styles.css": [
+   "d2af268d586ff1f2e57717f4b298bff8daf78b98"
+  ],
+  ".obsidian-mobile/plugins/periodic-notes/main.js": [
+   "64325e69b78111c3d0d6f12a724dd0a0dc430ba4"
+  ],
+  ".obsidian-mobile/plugins/periodic-notes/manifest.json": [
+   "f34394e8cc8ef3cc82966cfd2e8560942e630e0b"
+  ],
+  ".obsidian-mobile/plugins/periodic-notes/styles.css": [
+   "d388888f731ad3ea9654b2d9655ac8b2185e6778"
+  ],
+  ".obsidian-mobile/plugins/recent-files-obsidian/main.js": [
+   "a70e7604043e4fcafdfd8ab424dbf51d6f70509f"
+  ],
+  ".obsidian-mobile/plugins/recent-files-obsidian/manifest.json": [
+   "3f5c64b2cd30f5219a17c4fa28b7d003f2e1bf7b"
+  ],
+  ".obsidian-mobile/plugins/recent-files-obsidian/styles.css": [
+   "87e0c2d98f37cd7129fe10368af75b423ea22230"
+  ],
+  ".obsidian-mobile/plugins/templater-obsidian/main.js": [
+   "3d4fd89684df6a043fd6f7396995522f79a4c765"
+  ],
+  ".obsidian-mobile/plugins/templater-obsidian/manifest.json": [
+   "b2b3fdb41a80c74851f02674fc1065a570359086"
+  ],
+  ".obsidian-mobile/plugins/templater-obsidian/styles.css": [
+   "36aa4fac1ea65dc94a3fba43a0400bb6a7062899"
+  ],
+  ".obsidian-mobile/snippets/MCL Gallery Cards.css": [
+   "f416761edb0fb4a0210f215e3a06ed1ecc49dc2f"
+  ],
+  ".obsidian-mobile/snippets/MCL Multi Column.css": [
+   "7b0649b81ec557d5b76f17be22701a9758cda859"
+  ],
+  ".obsidian-mobile/snippets/bases-cards-tweak.css": [
+   "976e50a953768360fc599f4bbab63075c3eee7c4"
+  ],
+  ".obsidian-mobile/snippets/centered.css": [
+   "dc326653c4ef4c9c7c1d8721d83d495961a84e53"
+  ],
+  ".obsidian-mobile/snippets/compact-tasks.css": [
+   "dbb6d0511e340b63056d0fad2208a33a151a7500"
+  ],
+  ".obsidian-mobile/snippets/dataview-compact.css": [
+   "c2b1c6240c928b1ae7678f950aec098d3d52860f"
+  ],
+  ".obsidian-mobile/snippets/homepage-columns.css": [
+   "c886f68d070aad84cc0c640d512597c40d09be26"
+  ],
+  ".obsidian-mobile/themes/Minimal/manifest.json": [
+   "9079bf70144e9b704970dc2b9b7467f3831267cf"
+  ],
+  ".obsidian-mobile/themes/Minimal/theme.css": [
+   "306c92f2681606194a24142a1367a73e194e3e4d"
+  ],
+  ".obsidian-mobile/types.json": [
+   "472293f99f70cc2b6565ecb4154f92cb86a6c8f6"
   ],
   ".obsidian/app.json": [
    "abef2ddf5b567ce10e54c12827c04ea4cae64425",
@@ -749,7 +1061,8 @@
    "e2342f1f0016c62214b690409a4614664737c160"
   ],
   ".obsidian/daily-notes.json": [
-   "a2885f3b82a6dffba2fe8e4e729977632cc924f9"
+   "a2885f3b82a6dffba2fe8e4e729977632cc924f9",
+   "d9af2eb7764746a70fd18c7d7ba9caee419c524c"
   ],
   ".obsidian/graph.json": [
    "90a4623c049b2c9afc4382eb4cb981044af3ebd9"
@@ -1061,9 +1374,11 @@
    "36aa4fac1ea65dc94a3fba43a0400bb6a7062899"
   ],
   ".obsidian/plugins/vault-updater/main.js": [
-   "a86ea452346eb2ac350c51047bbcdc6b71055ec0"
+   "a86ea452346eb2ac350c51047bbcdc6b71055ec0",
+   "d0801deff91b1eed75a1fcffba24ecf104fecc0c"
   ],
   ".obsidian/plugins/vault-updater/manifest.json": [
+   "283351ea3d08bacfa3ad448f5adffb37ee526b6b",
    "420f4de0216d2e1a3e477cf7819297b414894b48"
   ],
   ".obsidian/scripts/wordheat_index.py": [
@@ -1114,6 +1429,7 @@
   ],
   ".obsidian/types.json": [
    "8a218e17430dbd7f459a74a984a8eda0ff9b347b",
+   "9921b8425717762d30b519e2e8ead09de2e10409",
    "bf23b97e95cd9a6dadef333ac5c48cfe82137532",
    "ef9d3b40821736cfc6b449f5994dbb14ab0036c9"
   ],
@@ -1161,10 +1477,14 @@
   ],
   "10.Template/projects/task - template.md": [
    "32f767c5ddf5f49c95824312b276e83166b7370e",
+   "477e9ed6217141208d66e0eb58b8c1608f93f691",
    "b7bceb5cd1ab2dc14c8611f45c5d8d128fe1ec25",
    "f038ce8e3815fbcedcefeb8b1be0ead27e59ea5d"
   ],
   "10.Template/projects/try.md": [
+   "170e94b90563f104faa718904a41075894c8b99b",
+   "1c32265cffc8d982ab5b379587112a366612d4a4",
+   "3cc293b3c1b614353cf8e80e276d57bc28fd1450",
    "da4f05bccca31d356f2a0e76fc73a24d6bd9b2de"
   ],
   "10.Template/todo/daily.md": [
@@ -1262,6 +1582,7 @@
   ],
   "4.Projects/II.tasks/a1-001-第一个task.md": [
    "23350df14d338ffa50073a2e995d6b2bc0c86fdb",
+   "3b0e57d3e46dcc1c7786dee03720568c9d06ddaf",
    "4ab88dc001b4195be37aa232b82553c9563057c9",
    "7150348cc4c267b48d9d7cb41a874b80bad34124"
   ],
@@ -1269,10 +1590,12 @@
    "1aa1cc2edc249153ea49221915a2cd56a1e2bd00"
   ],
   "4.Projects/III.dashboard/task总览.md": [
-   "29f2a06c2688f3609091a97453bd2670201f948b"
+   "29f2a06c2688f3609091a97453bd2670201f948b",
+   "cd5a84db4ee2fdf38bd7684a5c305920a74398b4"
   ],
   "4.Projects/III.dashboard/项目总览.md": [
    "abb716c19cf9ad917fed2e8f72c94b1aa3a0ad59",
+   "b8ccf2fc59414356e4c3ddbefdeccf205eefdfb3",
    "c20cbdb2143db2638d890121dfad10a6415728cc"
   ],
   "4.Projects/README.md": [
@@ -1337,6 +1660,9 @@
   ],
   "assets/Pasted image 20260626174019.png": [
    "4b1741179f072cfdadfb3a90d954c8112f7c4426"
+  ],
+  "homepage-mobile.md": [
+   "8760f50c4782630037dff4e203641cd6395d1bf8"
   ],
   "homepage.md": [
    "0d16f2e3bd9a3ffa71d96bc415fa603057a29ae9",
@@ -2029,7 +2355,7 @@
    "sha": "6695c701ced0ee25f8b0942c1ef50b22621943c2"
   }
  },
- "notes": "- 图书馆新增两本示例书：自私的基因（未读完）和 MakeMoneyEasy（概览）,打开就能看到全部五个分组",
+ "notes": "v1.2.3\n- 新增轻量手机配置和静态手机首页，手机配置保留 10 个常用插件。\n- 修正日记模板路径；更新器改为并发下载，并校验镜像文件。\n- try 记录新增表单录入和纯文本保存，任务模板与看板兼容旧记录。\n\n首次使用手机配置：在 Obsidian 设置里把“覆盖配置文件夹”设为 `.obsidian-mobile`，再到 Homepage 插件设置中选择 `homepage-mobile`。插件数据不随版本发布；请在桌面端运行 Vault Updater，再让 iCloud 同步到手机。",
  "pkgs": {
   ".obsidian/plugins/better-word-count": "0.10.1",
   ".obsidian/plugins/calendar": "1.5.10",
@@ -2061,11 +2387,11 @@
   ".obsidian/plugins/remember-cursor-position": "1.0.9",
   ".obsidian/plugins/shortcuts-extender": "2.2.0",
   ".obsidian/plugins/templater-obsidian": "2.16.2",
-  ".obsidian/plugins/vault-updater": "1.0.0",
+  ".obsidian/plugins/vault-updater": "1.0.1",
   ".obsidian/themes/Minimal": "7.7.19"
  },
- "ref": "b4038a216b41a5b6c047ed9489ab77b7b6f58f91",
+ "ref": "4827f6109321251bd01bc67cbd4c8f645e88ccf6",
  "repo": "jady21a/obsidian-workflow-vault",
  "schema": 1,
- "version": "1.2.2"
+ "version": "1.2.3"
 }
