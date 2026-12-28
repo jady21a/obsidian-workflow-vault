@@ -9,7 +9,7 @@ tags:
 
 **子目录**
 - `books/` —— 书籍笔记（封面图放 `books/assets/`）
-- `media-DB/movie`、`media-DB/series` —— 用 Media DB 插件抓取的影视条目
+- `media-DB/movie`、`media-DB/series` —— 已有影视条目（保留原目录与示例）
 - `douban/` —— 豆瓣插件抓取的条目（book / movie / teleplay）
 
 **两个入口页**
@@ -19,7 +19,7 @@ tags:
 注:Bases 卡片视图依赖自研插件 Editable Cards(`editable-cards`,已内置),要先在「第三方插件」里启用。书的分类看 `阅读状态`(未开始 / 正在阅读 / 已读完 / 未读完),只翻了个大概的书在 `阅读方式` 填 `概览` 就会进「概览」视图;影视看 `state`(待看 / 正在观看 / 已看 / 弃剧)
 
 **新建方式**
-- 装 Book Search / Media DB / 豆瓣 插件后，命令面板搜索书籍/电影名称自动抓取（模板已对接字段）。
+- 使用内置豆瓣插件搜索并导入书籍或影视条目，也可用 Templater 手动新建并填写对应模板。
 
 **这里现在有**
 > [!tip] 夹带点私货 😏

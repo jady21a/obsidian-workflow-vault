@@ -12,7 +12,7 @@ tags:
 > 设置 → Templater → **Template folder location** 指向 `10.Template`。本库已配好,但如果你把目录搬到别处,要同步改这里,否则所有模板/快捷键都不生效。
 
 **子目录**
-- `book&movie/` —— 书籍 / 影视笔记模板(配合 Book Search、Media DB、豆瓣插件)
+- `book&movie/` —— 书籍 / 影视笔记模板(可手动调用或配合豆瓣插件)
 - `projects/` —— 项目 / 任务模板
 - `todo/` —— 每日 / 每周笔记模板
 
@@ -25,15 +25,15 @@ tags:
 | `projects/try` | 常用小片段,插入到正文 | `Cmd+.` 插入 |
 | `todo/daily` | 每日笔记(今日目标 / scheduled / 复盘 / 记录) | Periodic Notes / Calendar 点日期生成;或 `Option+↑` 打开今天 |
 | `todo/weekly` | 每周笔记骨架 | Periodic Notes 周笔记 |
-| `book&movie/book-ch`、`book-en` | 书籍笔记(中 / 英) | Book Search 搜书名时套用 |
-| `book&movie/movie-ch`、`movie-en` | 影视笔记(中 / 英) | Media DB 搜片名时套用 |
+| `book&movie/book-ch`、`book-en` | 书籍笔记(中 / 英) | 手动套用对应书籍模板 |
+| `book&movie/movie-ch`、`movie-en` | 影视笔记(中 / 英) | 手动套用对应影视模板 |
 | `book&movie/阅读记录模板` | 阅读记录条目 | 手动调用 |
 
 > 通用:任意位置按 `Cmd+T`(从模板新建)可手动选用上面任一模板。
 
 **两种触发方式的区别**
 - **文件夹模板(自动)**:已配置 `4.Projects/I.projects` → `project- template`、`4.Projects/II.tasks` → `task - template`。在这两个目录里新建笔记会**自动套对应模板**,不用手动选(设置 → Templater → Folder Templates 可查看 / 修改)。
-- **手动 / 插件触发**:其余模板靠 `Cmd+T`、首页按钮或 Book Search / Media DB 等插件调用。
+- **手动 / 插件触发**:其余模板靠 `Cmd+T`、首页按钮或已启用的对应插件调用。
 
 **自定义提示**
 - 想改所有新建笔记的字段或结构,直接改这里的模板即可,已存在的旧笔记不受影响。

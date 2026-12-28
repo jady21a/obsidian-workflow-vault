@@ -10,8 +10,6 @@ const actions = [
   { label: "本周总结", shortLabel: "本周总结", command: "periodic-notes:open-weekly-note", variant: "muted", row: "top" },
   { label: "新建 Task", shortLabel: "Task", command: "templater-obsidian:create-10.Template/projects/task - template.md", variant: "dark", row: "bottom" },
   { label: "新建 Project", shortLabel: "Project", command: "templater-obsidian:create-10.Template/projects/project- template.md", variant: "dark", row: "bottom" },
-  { label: "New Book", shortLabel: "Book", command: "obsidian-book-search-plugin:open-book-search-modal", variant: "dark", row: "bottom" },
-  { label: "New Movie", shortLabel: "Movie", command: "obsidian-media-db-plugin:open-media-db-search-modal-with-movie", variant: "dark", row: "bottom" },
 ];
 
 // 命令不存在时(改了模板名/路径、插件没开)给出提示，而不是点了没反应

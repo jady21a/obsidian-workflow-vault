@@ -43,13 +43,11 @@ cssclasses:
 - **Iconize (icon-folder)** — 目录的彩色图标
 - **Contribution Graph** — 首页「热力图」。⚠️ 本库对其打了一个小补丁：点击文件列表区域之外的地方时，自动关闭已展开的文件列表（基于原版 v0.10.0，Apache-2.0，改动详见插件目录 `MODIFICATIONS.md`）
 
-**书籍电影插件**（书 / 影录入工作流，用到再装并各自配置 API）
-- **Book Search** — 搜书名自动抓书籍信息(首页「New Book」)
-- **Media DB** — 搜片名自动抓影视信息(首页「New Movie」，需填 OMDb Key)
+**书籍电影插件**（书 / 影录入工作流，按需配置）
 - **豆瓣** — 豆瓣条目抓取(book / movie / teleplay)
 - **Bases**（核心插件，默认开启）— `2.Read/bases图书馆.base`（书架总览：在读 / 已读 / 待读 / 未读完 / 概览一页分组；年度书单）、`2.Read/bases影视库.base`（影视总览：在看 / 已看 / 待看 / 弃剧一页分组；片单 / 口味对照 / 按年代）两个卡片库，卡片视图靠下方自研插件 **Editable Cards** 渲染
 
-> 三者模板已就绪（`10.Template/book&movie/`），不装也能手动填写字段, 但是一键导入更快。
+> 书籍与影视模板已就绪（`10.Template/book&movie/`），可通过豆瓣插件导入，也可手动套用模板填写字段。
 
 
 ### **其他插件**（体验增强 / 个人偏好，不影响示例运行，在「设置 → 第三方插件」中按需启用）
@@ -57,8 +55,7 @@ cssclasses:
 - **Excalidraw** / **Mindmap NextGen** — 手绘白板 / 思维导图
 - **Quiet Outline** — 大纲增强
 - **Recent Files** / **Remember Cursor Position** — 最近文件 / 记住上次光标位置
-- **Mousewheel Image Zoom** — 滚轮缩放图片
-- **QuickAdd** / **Shortcuts Extender** — 快捷捕获 / 快捷键扩展
+- **Shortcuts Extender** — 快捷键扩展
 - **Open in New Tab** — 链接默认在新标签打开
 - **Title Serial Number** — 标题自动编号
 - **Clear Unused Images** — 清理无引用的图片
@@ -152,14 +149,10 @@ cssclasses:
 | Iconize                                                            | Florian Woelki                                 | https://obsidian.md/plugins?id=obsidian-icon-folder                |
 | Contribution Graph | vran | https://obsidian.md/plugins?id=contribution-graph |
 | Echarts                                                            | windily-cloud & Cuman                          | https://obsidian.md/plugins?id=obsidian-echarts                    |
-| Book Search                                                        | anpigon                                        | https://obsidian.md/plugins?id=obsidian-book-search-plugin         |
-| Media DB                                                           | Moritz Jung                                    | https://obsidian.md/plugins?id=obsidian-media-db-plugin            |
 | Douban（豆瓣）                                                         | Wanxp                                          | https://obsidian.md/plugins?id=obsidian-douban-plugin              |
 | Excalidraw                                                         | Zsolt Viczian                                  | https://obsidian.md/plugins?id=obsidian-excalidraw-plugin          |
 | Mindmap NextGen                                                    | —                                              | https://obsidian.md/plugins?id=obsidian-mindmap-nextgen            |
 | Quiet Outline                                                      | the_tree                                       | https://obsidian.md/plugins?id=obsidian-quiet-outline              |
-| Mousewheel Image Zoom                                              | Nico Jeske                                     | https://obsidian.md/plugins?id=mousewheel-image-zoom               |
-| QuickAdd                                                           | Christian B. B. Houmann                        | https://obsidian.md/plugins?id=quickadd                            |
 | Shortcuts Extender                                                 | —                                              | https://obsidian.md/plugins?id=shortcuts-extender                  |
 | Open in New Tab                                                    | Patrick Lee                                    | https://obsidian.md/plugins?id=open-in-new-tab                     |
 | Title Serial Number                                                | Domenic                                        | https://obsidian.md/plugins?id=obsidian-title-serial-number-plugin |
